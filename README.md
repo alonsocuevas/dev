@@ -55,7 +55,6 @@ Este proyecto incluye:
 - Boxicons
 - Devicon
 - EmailJS
-- Waypoints
 
 ---
 
@@ -134,6 +133,8 @@ Incluye proyectos como:
 ## 📬 Contacto
 
 Formulario funcional conectado mediante EmailJS para recepción de mensajes sin backend.
+
+Para habilitarlo, configura en EmailJS la plantilla `template_2z54hdq` con las variables `from_name`, `from_email`, `subject` y `message`, junto con el servicio `service_j1kx5x9`. El destinatario se define en la configuración de esa plantilla. Restringe el dominio autorizado desde la cuenta de EmailJS.
 
 ---
 
@@ -222,6 +223,14 @@ El proyecto consume recursos externos desde CDN:
 - OwlCarousel CDN
 - Typed.js CDN
 - EmailJS CDN
+
+## Analítica
+
+La portada y la página de títulos usan Umami Cloud para medir visitas y acciones predefinidas. El evento `Portfolio Action` incluye la propiedad `action` para desglosar enlaces y botones. No se envían nombre, correo ni mensaje del formulario; tampoco se crean identificadores personalizados.
+
+El sitio `alonsocuevas.github.io` está conectado a Umami Cloud mediante su Website ID en `analytics.js`. Los eventos personalizados se muestran en la sección Events del dashboard; la propiedad `action` distingue los botones. Configura la zona horaria del sitio como `America/Santiago` para consultar fechas y horas locales. El plan Hobby incluye hasta 100.000 eventos al mes y seis meses de retención.
+
+El proyecto no almacena credenciales privadas en el repositorio. La clave pública de EmailJS necesaria para el navegador se configura en `script.js`; el servicio y la plantilla deben existir y estar habilitados en EmailJS.
 
 ---
 

@@ -106,11 +106,15 @@ section {
 
 }
 
-.menu-btn {
+.menu-toggle {
     color: #0ef;
     font-size: 23px;
     cursor: pointer;
     display: none;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font-family: inherit;
 }
 
 .scroll-up-btn {
@@ -122,12 +126,14 @@ section {
     bottom: 10px;
     text-align: center;
     line-height: 45px;
-    color: #fff;
+    color: #06202b;
     z-index: 9999;
     font-size: 30px;
     border-radius: 6px;
     border-bottom-width: 2px;
     cursor: pointer;
+    border: 0;
+    padding: 0;
     opacity: 0;
     pointer-events: none;
     transition: all 0.3s ease;
@@ -181,7 +187,7 @@ section {
 .home .home-content a {
     display: inline-block;
     background: #0ef;
-    color: #fff;
+    color: #06202b;
     font-size: 25px;
     padding: 12px 36px;
     margin-top: 20px;
@@ -214,12 +220,12 @@ section {
 }
 
 @media (max-width: 947px) {
-    .menu-btn {
+    .menu-toggle {
         display: block;
         z-index: 999;
     }
 
-    .menu-btn i.active:before {
+    .menu-toggle i.active:before {
         content: "\f00d";
     }
 
@@ -307,4 +313,25 @@ section {
 
 span {
     color: #0ef;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
 }
